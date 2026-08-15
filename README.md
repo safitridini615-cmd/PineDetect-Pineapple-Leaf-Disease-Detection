@@ -1,4 +1,4 @@
-# pinedetest
+# pinedetect
 
 A new Flutter project.
 
