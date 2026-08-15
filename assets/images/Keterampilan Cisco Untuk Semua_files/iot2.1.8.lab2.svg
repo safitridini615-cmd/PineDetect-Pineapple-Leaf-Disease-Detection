@@ -1,0 +1,17 @@
+<svg width="279" height="240" viewBox="0 0 279 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_88)">
+<rect width="279" height="240" fill="white"/>
+<path d="M195.5 39C195.5 47.0939 189.686 54.9211 179.194 60.8666C168.777 66.7697 154.218 70.5 138 70.5C121.782 70.5 107.223 66.7697 96.8061 60.8666C86.3141 54.9211 80.5 47.0939 80.5 39C80.5 30.9061 86.3141 23.0789 96.8061 17.1334C107.223 11.2303 121.782 7.5 138 7.5C154.218 7.5 168.777 11.2303 179.194 17.1334C189.686 23.0789 195.5 30.9061 195.5 39Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="-5.5" y="136.5" width="278" height="97" rx="48.5" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="-34" y="128" width="87" height="112" fill="white"/>
+<path d="M54.5 136L5 184L55 234" stroke="#3C63A7" stroke-width="5"/>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="116.355" y="44.0909">Start</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="65.9268" y="168.091">Please think of an </tspan><tspan x="74.1309" y="190.091">integer number </tspan><tspan x="62.113" y="212.091">between 0 and 128</tspan></text>
+<path d="M139 134L147.66 119H130.34L139 134ZM137.5 69V120.5H140.5V69H137.5Z" fill="#3C63A7"/>
+</g>
+<defs>
+<clipPath id="clip0_1_88">
+<rect width="279" height="240" fill="white"/>
+</clipPath>
+</defs>
+</svg>

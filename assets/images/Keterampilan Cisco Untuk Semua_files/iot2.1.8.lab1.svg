@@ -1,0 +1,31 @@
+<svg viewBox="0 0 657 391" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_97)">
+<rect width="657" height="391" fill="white"/>
+<rect x="6.5" y="4.5" width="150" height="55" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="1.8952" y="2.42574" width="149.579" height="54.2313" transform="matrix(1 0 -0.241922 0.970296 231.916 5.07205)" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="4.51285" y="-0.0267398" width="93.7396" height="93.7396" transform="matrix(0.900019 -0.435851 0.90512 0.425156 217.475 132.987)" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<path d="M591.5 267.5C591.5 287.905 574.74 304.5 554 304.5C533.26 304.5 516.5 287.905 516.5 267.5C516.5 247.095 533.26 230.5 554 230.5C574.74 230.5 591.5 247.095 591.5 267.5Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="6.5" y="106.5" width="150" height="47" rx="23.5" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="6.67551" y="229.464" width="181.949" height="62.3808" rx="31.1904" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="-13" y="223" width="57.4719" height="73.9868" fill="white"/>
+<path d="M45.4627 228.285L12.7632 259.993L45.793 293.023" stroke="#3C63A7" stroke-width="5"/>
+<path d="M358.5 292.241L305.5 330.905L252.5 292.241L252.5 230.5L358.5 230.5L358.5 292.241Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<path d="M599.98 107.467L643.426 150L599.98 192.533L510.02 192.533L466.574 150L510.02 107.467L599.98 107.467Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="465.5" y="7.5" width="177" height="65" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="479.5" y="7.5" width="149.778" height="65" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="47.835" y="37.0909">Process</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="281.565" y="38.0909">Data</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="508.868" y="36.0909">Predefined&#10;</tspan><tspan x="522.835" y="58.0909">Process</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="27.8477" y="134.091">Termination</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="270.723" y="134.091">Decision</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="504.017" y="151.091">Preparation</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="74.207" y="263.091">Display</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="266.4" y="357.091">Off Page&#10;</tspan><tspan x="259.605" y="379.091">Connector</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="506.605" y="330.091">Connector</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_1_97">
+<rect width="657" height="391" fill="white"/>
+</clipPath>
+</defs>
+</svg>

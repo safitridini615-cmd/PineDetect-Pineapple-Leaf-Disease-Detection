@@ -1,0 +1,9 @@
+<svg  viewBox="0 0 391 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="391" height="126" fill="white"/>
+<rect x="4.51285" y="-0.0267398" width="115" height="115" transform="matrix(0.900019 -0.435851 0.90512 0.425156 86.4754 65.2537)" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<path d="M6 63L21 71.6603V54.3397L6 63ZM92 61.5L19.5 61.5V64.5L92 64.5V61.5Z" fill="#3C63A7"/>
+<path d="M385 63L370 54.3397V71.6603L385 63ZM295 64.5L371.5 64.5V61.5L295 61.5V64.5Z" fill="#3C63A7"/>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="138.56" y="68.0909">Is M correct?</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="47.0596" y="58.0909">No</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="320.113" y="58.0909">Yes</tspan></text>
+</svg>

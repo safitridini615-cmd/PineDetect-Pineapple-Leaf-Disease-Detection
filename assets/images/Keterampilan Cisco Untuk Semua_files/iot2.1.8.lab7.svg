@@ -1,0 +1,22 @@
+<svg width="287" height="533" viewBox="0 0 287 533" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_60)">
+<rect width="287" height="533" fill="white"/>
+<path d="M211.5 36.5C211.5 43.8053 205.814 51.022 195.264 56.5604C184.832 62.0373 170.247 65.5 154 65.5C137.753 65.5 123.168 62.0373 112.736 56.5604C102.186 51.022 96.5 43.8053 96.5 36.5C96.5 29.1947 102.186 21.978 112.736 16.4396C123.168 10.9627 137.753 7.5 154 7.5C170.247 7.5 184.832 10.9627 195.264 16.4396C205.814 21.978 211.5 29.1947 211.5 36.5Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="2.5" y="117.5" width="278" height="97" rx="48.5" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="-26" y="109" width="87" height="112" fill="white"/>
+<path d="M62.5 117L13 165L63 215" stroke="#3C63A7" stroke-width="5"/>
+<path d="M215.982 266.012L276.421 325L215.982 383.988L92.0178 383.988L31.5793 325L92.0178 266.012L215.982 266.012Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<path d="M201.5 491.057L153.5 525.91L105.5 491.057L105.5 435.5L201.5 435.5L201.5 491.057Z" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<path d="M154 115L162.66 100H145.34L154 115ZM152.5 68V101.5H155.5V68H152.5Z" fill="#3C63A7"/>
+<path d="M154 264L162.66 249H145.34L154 264ZM152.5 217V250.5H155.5V217H152.5Z" fill="#3C63A7"/>
+<path d="M154 433L162.66 418H145.34L154 433ZM152.5 386V419.5H155.5V386H152.5Z" fill="#3C63A7"/>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="132" y="41.5909">Start</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="78.4268" y="152.091">Please think of an </tspan><tspan x="87.6309" y="174.091">integer number </tspan><tspan x="74.613" y="196.091">between 0 and 128</tspan></text>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="95.561" y="321.091">a = 0, b = 128, &#10;</tspan><tspan x="132.462" y="343.091">t = 0</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_1_60">
+<rect width="287" height="533" fill="white"/>
+</clipPath>
+</defs>
+</svg>

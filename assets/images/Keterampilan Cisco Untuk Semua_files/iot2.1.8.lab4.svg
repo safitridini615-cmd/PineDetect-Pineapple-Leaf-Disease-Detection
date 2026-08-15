@@ -1,0 +1,13 @@
+<svg width="234" height="90" viewBox="0 0 234 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_123)">
+<rect width="234" height="90" fill="white"/>
+<rect x="2.5" y="2.5" width="229" height="85" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<rect x="20.5" y="2.5" width="194" height="85" fill="white" stroke="#3C63A7" stroke-width="5"/>
+<text fill="black" xml:space="preserve" style="white-space: pre" font-family="Inter" font-size="20" font-weight="bold" letter-spacing="0em"><tspan x="58.0781" y="37.0909">M = (a + b) / 2&#10;</tspan><tspan x="88.1377" y="64.0909">t = t + 1</tspan></text>
+</g>
+<defs>
+<clipPath id="clip0_1_123">
+<rect width="234" height="90" fill="white"/>
+</clipPath>
+</defs>
+</svg>
